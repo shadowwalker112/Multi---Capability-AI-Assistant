@@ -27,3 +27,55 @@ A Python assistant built with the Groq API that combines **3 core capabilities**
 2. Install dependencies:
    ```bash
    pip install -r requirements.txt
+
+---
+
+### 5. `examples.txt`
+
+```text
+=== Example 1: Help Command ===
+Input: help
+Output:
+Multi-Capability Assistant - Commands & Examples
+----------------------------------------------
+- Email Writer:   "Write a friendly email to the team about Friday's sprint demo"
+- Summarizer:     "Summarize: <paste your text here>" (optional tags: [short], [medium], [detailed])
+- Tools:          "Calculate 15% of 240", "Convert 100 USD to PKR", "Analyze [10, 20, 30] average", "Search AI trends"
+- Chat (Memory):  Any general question or follow-up (remembers earlier turns)
+- Commands:       Type 'help' to see this menu, or 'exit' / 'quit' to stop
+
+=== Example 2: Unit Converter Tool ===
+Input: Convert 100 USD to PKR
+Tool Called: convert_units(value=100, from_unit="USD", to_unit="PKR")
+Output: 100 USD is equal to 27,800 PKR (based on the static conversion rate of 1 USD = 278 PKR).
+
+=== Example 3: Calculator Tool ===
+Input: Calculate 15% of 240
+Tool Called: calculate(expression="0.15 * 240")
+Output: 15% of 240 is 36.0.
+
+=== Example 4: Data Analyzer Tool ===
+Input: Analyze [12, 18, 24, 30] average
+Tool Called: analyze_data(data_string="[12, 18, 24, 30]", operation="average")
+Output: The average of [12, 18, 24, 30] is 21.0.
+
+=== Example 5: Smart Summarizer ===
+Input: Summarize: [short] Agentic AI systems combine language models with external tools and persistent memory to handle multi-step workflows reliably.
+Output:
+Summary Analytics
+- Original: 17 words (~1 sentences)
+- Summary: 12 words
+- Reduction: 29.4%
+- Style: short
+
+Summary:
+Agentic AI systems pair language models with tools and memory for multi-step tasks.
+
+=== Example 6: Enhanced Email Writer ===
+Input: Write a friendly email to the team about Friday's sprint demo
+Output:
+Subject: Quick Heads-Up: Friday's Sprint Demo!
+
+Hi Team,
+
+Just a quick note to remind everyone about our sprint demo this Friday...
